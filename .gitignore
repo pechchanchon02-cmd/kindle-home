@@ -1,0 +1,6 @@
+# local only: jailbreak files, backups, renders, previews
+jailbreak/
+out/
+art/*.png
+art/*.json
+__pycache__/
