@@ -4,3 +4,4 @@ out/
 art/*.png
 art/*.json
 __pycache__/
+kindle/old/
